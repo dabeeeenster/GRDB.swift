@@ -39,7 +39,7 @@ if ProcessInfo.processInfo.environment["SPI_BUILDER"] == "1" {
 }
 
 // GRDB+SQLCipher
-dependencies.append(.package(url: "https://github.com/sqlcipher/SQLCipher.swift.git", exact: "4.19.0"))
+dependencies.append(.package(url: "https://github.com/sqlcipher/SQLCipher.swift.git", exact: "4.20.0"))
 cSettings.append(.define("SQLITE_HAS_CODEC"))
 swiftSettings.append(.define("SQLITE_HAS_CODEC"))
 swiftSettings.append(.define("SQLCipher"))
